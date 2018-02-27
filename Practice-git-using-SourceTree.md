@@ -15,6 +15,8 @@ https://imgur.com/syOCqwd
 7. After several commits and you are ready to submit all the changes to the remote repository, click "push", and click "ok" once you check the url information is correct
 https://imgur.com/nDZRFxa
 
+***
+
 Other references:
 * SourceTree Official Documentation: https://confluence.atlassian.com/bitbucket/create-a-git-or-mercurial-repository-760120240.html
 * Tutorial: https://www.youtube.com/watch?v=srXdUml4_HM
