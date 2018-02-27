@@ -1,0 +1,19 @@
+1. Copy the url from github
+![](https://imgur.com/S61kNnT)
+
+2. click "new -> clone from url" on github
+![](https://imgur.c)
+
+3. paste the url and set the destination path
+![](https://imgur.com/puRQZl3)
+
+4. Click Clone to copy the project to your local machine. Now you are ready to edit the files.
+
+5. When you want to record your current version locally, select the files you want to commit in the "staged files" section , and click "commit"
+![](https://imgur.com/logTll9)
+
+6. remember to add some message to explain the changes of the commit to facilitate future debugging
+![](https://imgur.com/syOCqwd)
+
+7. After several commits and you are ready to submit all the changes to the remote repository, click "push", and click "ok" once you check the url information is correct
+![](https://imgur.com/nDZRFxa)
