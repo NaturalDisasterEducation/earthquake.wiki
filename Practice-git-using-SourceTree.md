@@ -1,5 +1,5 @@
-1. Copy the url(https://github.com/NaturalDisasterEducation/practice.git) from github
-_https://imgur.com/S61kNnT_
+1. Copy the url from github
+__https://imgur.com/S61kNnT__
 
 3. paste the url and set the destination path
 _https://imgur.com/puRQZl3_
